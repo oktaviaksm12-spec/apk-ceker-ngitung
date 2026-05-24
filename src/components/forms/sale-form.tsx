@@ -72,7 +72,7 @@ export function SaleForm({ products }: SaleFormProps) {
   } = useForm<SaleFormValues>({
     resolver: zodResolver(saleFormSchema),
     defaultValues: {
-      soldAt: new Date().toISOString().slice(0, 16),
+      soldAt: new Date().toISOString().slice(0, 16) as any,
       notes: "",
       items: [{ ...emptyItem }],
     },
